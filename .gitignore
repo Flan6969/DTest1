@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Cached market data (re-downloaded on demand)
+data_cache/
+
+# Generated result artifacts (re-created by running the pipeline)
+sweep_results.csv
+param_sensitivity.csv
+bootstrap_results.csv
+cross_sectional_results.csv
